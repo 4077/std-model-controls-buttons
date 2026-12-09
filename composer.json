@@ -2,6 +2,7 @@
     "name": "fed/std-model-controls-buttons",
     "type": "ewma-module",
     "description": "ewma model buttons control",
+    "license": "MIT",
     "version": "0.3.0",
     "authors": [
         {
