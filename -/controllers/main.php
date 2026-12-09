@@ -33,11 +33,12 @@ class Main extends \Controller
                         'data'  => $data,
                         'class' => 'button ' . ($buttonData['class'] ?? ''),
                         'icon'  => $buttonData['icon'] ?? false,
-                        'title' => $buttonData['title'] ?? false
+                        'title' => $buttonData['title'] ?? false,
+                        'attrs' => $buttonData['attrs'] ?? []
                     ])
                 ]);
             } elseif ($href = ap($buttonData, 'href')) {
-                $href = str_replace('%id', $this->model->id, $href);
+                $href = str_replace('%id', $this->model->id, (string)$href);
 
                 $v->assign('button', [
                     'CONTENT' => $this->c('\std\ui tag:view:a', [

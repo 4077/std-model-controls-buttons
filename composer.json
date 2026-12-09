@@ -2,7 +2,7 @@
     "name": "fed/std-model-controls-buttons",
     "type": "ewma-module",
     "description": "ewma model buttons control",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "authors": [
         {
             "name": "fed",
@@ -11,6 +11,9 @@
     ],
     "minimum-stability": "stable",
     "require": {
-        "fed/ewma-module-installer-plugin": "~0.0.1"
+        "php": ">=8.5",
+        "fed/ewma-module-installer-plugin": "~0.0.1",
+        "fed/std": "*",
+        "fed/std-ui": "*"
     }
 }
